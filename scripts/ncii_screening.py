@@ -29,6 +29,7 @@ from bs4 import BeautifulSoup
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ncii_scrape as base  # noqa: E402
+import ncii_load  # noqa: E402
 
 BASE = base.BASE
 ROOT = base.ROOT / "screening"
@@ -246,10 +247,7 @@ BEGIN;
         obtain = pg.get("Where to Obtain:")
         parts = [p.strip() for p in obtain.split(";")]
         vendor = parts[0] or None
-        site = pg.get("Website") or next((p for p in parts if re.search(r"www\.|https?://", p)), "")
-        site = site.split(";")[0].strip()
-        if site and not site.startswith("http"):
-            site = "https://" + site
+        site = ncii_load.site_url(pg.get("Website")) or ncii_load.site_url(obtain)
         sql.append(f"\n-- {title}: {', '.join(m for m, _ in measures)}")
         sql.append(f"INSERT OR IGNORE INTO tool (id, name, vendor, notes, url) VALUES ({q(tid)}, {q(title)}, "
                    f"{q(vendor)}, {q('On the ' + SRC_CHART)}, {q(site or None)});")

@@ -209,10 +209,7 @@ BEGIN;
         pg = Page(fields[mids[0]], checks[mids[0]])
         obtain = pg.get("Where to Obtain:")
         parts = [p.strip() for p in obtain.split(";")]
-        site = (pg.get("Website") or "").split(";")[0].strip() or next(
-            (p for p in parts if re.search(r"www\.|https?://", p)), "")
-        if site and not site.startswith("http"):
-            site = "https://" + site
+        site = ncii_load.site_url(pg.get("Website")) or ncii_load.site_url(obtain)
         sql.append(f"\n-- {' / '.join(titles)} -> {tid}: {', '.join(m for m, _ in measures)}")
         sql.append(f"INSERT OR IGNORE INTO tool (id, name, vendor, notes, url) VALUES ({q(tid)}, {q(titles[0])}, "
                    f"{q(parts[0] or None)}, {q('On the ' + SRC_CHART)}, {q(site or None)});")

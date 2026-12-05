@@ -62,6 +62,21 @@ def q(v):
     return "'" + str(v).replace("'", "''") + "'"
 
 
+URL_RE = re.compile(r"(?<![@\w.-])(?:https?://|www\.)[^\s;,()<>]+"
+                    r"|(?<![@\w.-])[a-z0-9-]+(?:\.[a-z0-9-]+)*\.(?:com|org|edu|net|gov|us)(?:/[^\s;,()<>]*)?", re.I)
+
+
+def site_url(text):
+    """The first web address in NCII's "Where to Obtain" text, as a link: a full http(s) URL if there is
+    one, else www.something, else a bare domain. Email addresses are skipped. None if there is none."""
+    found = [m.group(0).rstrip(".") for m in URL_RE.finditer(text or "")]
+    for test in (lambda u: u.lower().startswith("http"), lambda u: u.lower().startswith("www."), lambda u: True):
+        for u in found:
+            if test(u):
+                return u if u.lower().startswith("http") else "https://" + u
+    return None
+
+
 def slug(title):
     s = title.lower().replace("®", "").replace("&", "and")
     s = re.sub(r"\(previously[^)]*\)", "", s)
@@ -302,9 +317,7 @@ BEGIN;
         first = Study(studies[0]["study_id"], fields[studies[0]["study_id"]], checks[studies[0]["study_id"]])
         obtain = first.get("Where to Obtain:", "Summary").split(";")
         vendor = obtain[0].strip() or None
-        site = next((p.strip() for p in obtain if re.search(r"www\.|https?://|\.(com|org|edu|net)\b", p)), None)
-        if site and not site.startswith("http"):
-            site = "https://" + site
+        site = site_url("; ".join(obtain))
         sql.append(f"\n-- {title} ({len(studies)} {'study' if len(studies) == 1 else 'studies'})")
         sql.append(f"INSERT OR IGNORE INTO tool (id, name, vendor, notes, url) VALUES "
                    f"({q(tid)}, {q(title)}, {q(vendor)}, {q('On the ' + SRC_CHART)}, {q(site)});")
