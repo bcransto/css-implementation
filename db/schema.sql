@@ -1,4 +1,4 @@
--- MTSS tier-definition schema, v0.18
+-- MTSS tier-definition schema, v0.19
 -- Changes from v0.1 (after simplifier + breaker review):
 --   * numeric grade bounds on area, area_screener; new tool_license replaces tool.owned
 --   * area_core link table (an area can have two cores)
@@ -37,6 +37,8 @@ PRAGMA foreign_keys = ON;
 --   two lines of the Tier 1 "flagged students" block that had no column.
 -- v0.18: protocol.pm_measure ('-' = the whole tool), the same move for the PM tool: a row can say DIBELS Maze
 --   rather than DIBELS, and the page shows NCII's PM ratings for that instrument.
+-- v0.19: reliability_d and validity_d on ncii_screening and ncii_pm: NCII's "d" (disaggregated data available)
+--   sits beside those bubbles, not beside classification accuracy.
 
 CREATE TABLE area (
   id          TEXT PRIMARY KEY,           -- 'math-6', 'reading-k2'
@@ -182,6 +184,8 @@ CREATE TABLE ncii_screening (
   ca_spring_d INTEGER NOT NULL DEFAULT 0,
   reliability TEXT CHECK (reliability IN ('convincing','partial','unconvincing','unavailable')),
   validity    TEXT CHECK (validity    IN ('convincing','partial','unconvincing','unavailable')),
+  reliability_d INTEGER NOT NULL DEFAULT 0,  -- v0.19
+  validity_d    INTEGER NOT NULL DEFAULT 0,  -- v0.19
   sample_rep  TEXT,                       -- Sample Representativeness, NCII's classification: 'National without Cross-Validation'
   bias_analysis TEXT,                     -- 'Provided' | 'Not Provided': whether the vendor submitted one
   as_of       TEXT,                       -- YYYY-MM the row was copied from the chart
@@ -190,8 +194,8 @@ CREATE TABLE ncii_screening (
 );
 
 -- NCII academic progress monitoring tools chart, one row per chart row (tool x measure x grade x type).
--- No row for a tool = not on the chart. Same rating vocabulary as ncii_screening; the chart's
--- legend lists the "d" marker but no PM cell carries one, so there are no *_d flags here.
+-- No row for a tool = not on the chart. Same rating vocabulary as ncii_screening. *_d = NCII's "d",
+-- disaggregated data available (v0.19). The chart also prints it beside the slope bubbles; no column for that.
 CREATE TABLE ncii_pm (
   tool_id       TEXT NOT NULL REFERENCES tool(id),
   measure       TEXT NOT NULL,            -- NCII "Area": 'Computation', 'Maze', 'Reading'
@@ -200,6 +204,8 @@ CREATE TABLE ncii_pm (
   -- performance level standards
   reliability   TEXT CHECK (reliability IN ('convincing','partial','unconvincing','unavailable')),
   validity      TEXT CHECK (validity IN ('convincing','partial','unconvincing','unavailable')),
+  reliability_d INTEGER NOT NULL DEFAULT 0,  -- v0.19
+  validity_d    INTEGER NOT NULL DEFAULT 0,  -- v0.19
   bias_analysis TEXT,                     -- 'Provided' | 'Not Provided'
   -- growth standards
   slope_reliability TEXT CHECK (slope_reliability IN ('convincing','partial','unconvincing','unavailable')),  -- Sensitivity: Reliability of Slope

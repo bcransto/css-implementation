@@ -119,8 +119,8 @@
         <td class="c">{{ bubble(n.ca_fall, n.ca_fall_d) }}</td>
         <td class="c">{{ bubble(n.ca_winter, n.ca_winter_d) }}</td>
         <td class="c">{{ bubble(n.ca_spring, n.ca_spring_d) }}</td>
-        <td class="c">{{ bubble(n.reliability) }}</td>
-        <td class="c">{{ bubble(n.validity) }}</td>
+        <td class="c">{{ bubble(n.reliability, n.reliability_d) }}</td>
+        <td class="c">{{ bubble(n.validity, n.validity_d) }}</td>
         <td>{{ n.sample_rep or '' }}</td>
         <td>{{ n.bias_analysis or '' }}</td>
         <td class="muted">{{ n.as_of or '' }}</td></tr>
@@ -150,8 +150,8 @@
     <tr><td>{{ n.measure }}</td>
         <td>{{ n.grade|grade_span(n.grade) }}</td>
         <td>{{ n.measure_type }}</td>
-        <td class="c">{{ bubble(n.reliability) }}</td>
-        <td class="c">{{ bubble(n.validity) }}</td>
+        <td class="c">{{ bubble(n.reliability, n.reliability_d) }}</td>
+        <td class="c">{{ bubble(n.validity, n.validity_d) }}</td>
         <td>{{ n.bias_analysis or '' }}</td>
         <td class="c">{{ bubble(n.slope_reliability) }}</td>
         <td class="c">{{ bubble(n.slope_validity) }}</td>
@@ -162,7 +162,8 @@
   {% endfor %}</tbody>
 </table>
 </div>
-<p class="legend">{% for key, (sym, label) in NCII_RATINGS.items() %}<span class="bubble {{ key }}">{{ sym }}</span> {{ label }} &nbsp; {% endfor %} blank: not entered</p>
+<p class="legend">{% for key, (sym, label) in NCII_RATINGS.items() %}<span class="bubble {{ key }}">{{ sym }}</span> {{ label }} &nbsp; {% endfor %}
+  <span class="bubble">●<sup>d</sup></span> disaggregated data available (reliability and validity only) &nbsp; blank: not entered</p>
 {% else %}
 <p class="muted">No NCII progress monitoring ratings recorded. A tool with no rows here is not on the chart, or has not been entered yet.</p>
 {% endif %}

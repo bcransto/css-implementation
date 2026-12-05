@@ -8,7 +8,7 @@ Same shape as ncii_screening.py: https://charts.intensiveintervention.org/aprogr
 HTML table, one row per tool x measure ("Area") x grade x measure type (End Year Goal = general
 outcome, Short Term Skill = mastery). Each row links to /progressmonitoring/tool/?id=<id>, one page
 per measure, data in the HTML. A <sup>d</sup> beside a bubble = "Disaggregated data available";
-ncii_pm has no column for it, so it stays in chart.csv.
+ncii_pm keeps it for reliability and validity (reliability_d, validity_d); the slope flags stay in chart.csv.
 
 Load rules as before: never overwrite (fill NULL columns only); every row written carries as_of and
 its source. A measure already on the screening chart is the same measure row (its screening values
@@ -195,8 +195,9 @@ def load(out, db):
 -- i-Ready Inform ... and Growth Monitoring, Istation's ISIP (apostrophe variant), FAST CBMmath / CBMreading /
 -- earlyMath / earlyReading -> fastbridge (measure.notes names the FAST title).
 -- grade: Pre-K = -1. The PM checklist ("What dimensions does the tool assess?", 17 boxes) maps by
--- position to dimension (chart = 'pm'), per measure. The chart's 'd' (disaggregated data available)
--- has no column in ncii_pm and stays in data/ncii/pm/chart.csv.
+-- position to dimension (chart = 'pm'), per measure. reliability_d / validity_d = the chart's 'd'
+-- (disaggregated data available); an existing row keeps its flags. The 'd' beside the slope bubbles
+-- has no column and stays in data/ncii/pm/chart.csv.
 -- Apply to the LIVE database:
 --   ssh bcransto@pinto 'sqlite3 -bail ~/css-implementation/css.db' < db/migrations/{Path(out).name}
 BEGIN;
@@ -273,9 +274,12 @@ BEGIN;
                 row = {"tool_id": tid, "measure": m, "grade": int(r["grade"]), "measure_type": r["measure_type"]}
                 for c in RATING_COLS:
                     row[c] = r[c] if r[c] in RATINGS else None
+                row["reliability_d"] = int(r["reliability_d"])
+                row["validity_d"] = int(r["validity_d"])
                 row["bias_analysis"] = r["bias_analysis"] or None
                 row["as_of"] = AS_OF
-                sql.append(upsert("ncii_pm", ["tool_id", "measure", "grade", "measure_type"], row, q))
+                sql.append(upsert("ncii_pm", ["tool_id", "measure", "grade", "measure_type"], row, q,
+                                  keep=("reliability_d", "validity_d")))
                 stats["chart rows"] += 1
             flags = [c["selected"] == "1" for g in DIM_GROUPS for c in mp.checks if c["label"] == g]
             if len(flags) != len(dims):

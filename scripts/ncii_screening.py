@@ -6,11 +6,12 @@
 
 https://charts.intensiveintervention.org/ascreening is one HTML table, one row per tool x measure x
 grade ("Area" on the chart is the measure). Ratings are <img> alt text; a <sup>d</sup> beside a
-classification-accuracy bubble means "Disaggregated data available" (the chart's legend). Each row's
+bubble means "Disaggregated data available" (the chart's legend); on this chart it appears beside
+reliability and validity, never beside classification accuracy. Each row's
 title links to /screening/tool/?id=<id>; that id is per measure, not per tool, and the page renders
 its data in the HTML (one GET each). Page parsing reuses ncii_scrape.parse_page.
 
-Load rules (same as ncii_load.py): never overwrite (upserts fill NULL columns only; the ca_*_d flags of
+Load rules (same as ncii_load.py): never overwrite (upserts fill NULL columns only; the *_d flags of
 an existing row are left alone); every row written carries as_of and its source. Reliability,
 validity and classification-accuracy statistics tables are cached and parsed but not loaded.
 --db names a copy of the database to check new tool ids against (warns on a silent merge).
@@ -186,6 +187,9 @@ GRADE_WORDS = {"Kindergarten": 0, "First grade": 1, "Second grade": 2, "Third gr
                "Tenth grade": 10, "Eleventh grade": 11, "Twelfth grade": 12, "Twelth grade": 12}
 
 
+D_COLS = ("ca_fall_d", "ca_winter_d", "ca_spring_d", "reliability_d", "validity_d")
+
+
 def tool_id_for(title, measure, slugs):
     return EXISTING.get((title, measure)) or EXISTING.get((title, None)) or slugs[title]
 
@@ -223,11 +227,11 @@ def load(out, db=None):
 -- {len(chart)} tool x measure x grade rows), scraped {AS_OF} with scripts/ncii_screening.py. Brad's call (2026-12-04):
 -- load every tool, used here or not, as for the intervention chart.
 -- Rules: nothing that exists is overwritten (upserts fill NULL columns only; an existing ncii_screening
--- row keeps its ca_*_d flags); every row written carries as_of = '{AS_OF}' and its source.
+-- row keeps its *_d flags); every row written carries as_of = '{AS_OF}' and its source.
 -- Existing tools linked, not duplicated: DIBELS 8th Edition -> dibels; Star Reading -> star-r and Star Math
 -- -> star-m (one 'Star' title on the chart); SpringMath -> springmath and Reading Plus (InSight) -> reading-plus
 -- (both already here from the intervention chart).
--- grade: Pre-K = -1. ca_*_d = the chart's 'd', "Disaggregated data available". The 63 checkboxes of
+-- grade: Pre-K = -1. *_d = the chart's 'd', "Disaggregated data available". The 63 checkboxes of
 -- "What skills does the tool screen?" map by position to dimension (chart = 'screening'), per measure.
 -- Reliability, validity and classification-accuracy statistics are not loaded (they stay in the CSVs).
 -- Apply to the LIVE database:
@@ -314,13 +318,13 @@ BEGIN;
                 for c in RATING_COLS:
                     v = r[c]
                     row[c] = v if v in ("convincing", "partial", "unconvincing", "unavailable") else None
-                for c in ("ca_fall_d", "ca_winter_d", "ca_spring_d"):
+                for c in D_COLS:
                     row[c] = int(r[c])
                 row["sample_rep"] = r["sample_rep"] or None
                 row["bias_analysis"] = r["bias_analysis"] or None
                 row["as_of"] = AS_OF
                 sql.append(upsert("ncii_screening", ["tool_id", "measure", "grade"], row, q,
-                                  keep=("ca_fall_d", "ca_winter_d", "ca_spring_d")))
+                                  keep=D_COLS))
                 stats["chart rows"] += 1
             flags = mp.skill_flags()
             if len(flags) != len(dims):
