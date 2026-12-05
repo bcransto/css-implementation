@@ -1,0 +1,75 @@
+study_id,tool,study,case,age_grade,gender,race,ses,disability,ell,other
+2b5f2b4f34487836,Cover Copy Compare,Becker et al. (2009),1,4th grade,F,Not Reported,Not Reported,Received special education services in the areas of math and reading,Not Reported,
+6d5f6bc6fd423698,Cover Copy Compare,Cieslar et al. (2008),1,"16 years old, 9th grade",M,Not Reported,Not Reported,"Received special education services in reading, written language, and mathematics. Diagnosed with behavior disorder.",Not Reported,
+5c62dbb2884584c5,Cover Copy Compare,Codding et al. (2007),Benson,6th Grade,M,African American,Not Reported,Not Reported,Not Reported,
+5c62dbb2884584c5,Cover Copy Compare,Codding et al. (2007),Greta,6th Grade,F,White,Not Reported,Not Reported,Not Reported,
+5c62dbb2884584c5,Cover Copy Compare,Codding et al. (2007),Mary,6th Grade,F,Latin-American,Not Reported,Not Reported,Not Reported,
+4835b7c444538436,Cover Copy Compare,Poff et al. (2012),1,6th Grade/ 12 years old,M,Not Reported,Not Reported,"Behavior disorder; difficulties with reading, writing, and math",Not Reported,
+4835b7c444538436,Cover Copy Compare,Poff et al. (2012),2,4th Grade/ 10 years old,M,Not Reported,Not Reported,Behavior disorder; behind academically in math,Not Reported,
+4835b7c444538436,Cover Copy Compare,Poff et al. (2012),3,4th Grade/ 10 years old,M,Not Reported,Not Reported,Behavior disorder; below grade level in all academic areas,Not Reported,
+52489fbb6344c885,Cover Copy Compare,Poncy et al. (2007),Sandy,10 years old,F,Not Reported,Not Reported,Moderate Intellectual Disability,Not Reported,
+4fd5396d32448442,Incremental Rehearsal,Burns (2005),Student 1,Grade 3,Male,White,Not reported,LD,English speaker,Student 1 was an 8-year old third grade student. The median baseline score was 3 digits correct per minute on a single-digit multiplication probe.
+4fd5396d32448442,Incremental Rehearsal,Burns (2005),Student 2,Grade 3,Male,African American,Not reported,LD,English speaker,Student 2 was an 8-year old third grade student. His median baseline score was 8 digits correct per minute on a single-digit multiplication probe.
+4fd5396d32448442,Incremental Rehearsal,Burns (2005),Student 3,Grade 3,Female,White,Not reported,LD,English speaker,Student 3 was an 8-year old third grade student. Her median baseline score was 11 digits correct per minute on a single-digit multiplication probe.
+94dd232f6274b776,Incremental Rehearsal,Codding et al. (2010),Sarah,Grade 7,Female,Hispanic,Not reported,None,English speaker,"Sarah was a 12-year old, seventh grade, Hispanic girl from a midsized northeast suburban middle school (grades 6–8). She participated in general education classes, was not diagnosed with a learning disability, and English was her primary language. As part of the standard curriculum in seventh grade, Sarah participated in two mathematics courses (Interactive Mathematics, Number Sense & Geometry)."
+44686cd47b922953,Incremental Rehearsal,Matchett & Burns (2009),Elena,Grade 3,Female,Hispanic,Not reported,None,ELL,Elena was a 10-year old Hispanic third-grade student whose family spoke Spanish in her home. She received ELL services for 30 minutes each day.
+8db83f4bc4f2387d,Incremental Rehearsal,Peterson et al. (2014),Ania,Kindergarten,Female,White,Not reported,None,ELL,Ania was a 5 year old student whose first language was Polish.
+8db83f4bc4f2387d,Incremental Rehearsal,Peterson et al. (2014),Hai Yen,Kindergarten,Male,Asian,Not reported,None,ELL,Hai Yen was a 6 year old student whose first language was Hmong.
+8db83f4bc4f2387d,Incremental Rehearsal,Peterson et al. (2014),Hector,Kindergarten,Male,Hispanic,Not reported,None,ELL,Hector was a 6-year old boy whose first language was Spanish.
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),1,13 years,M,Caucasian,Free Lunch,LD,,IQ= 120; Reading grade score= 4.0
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),2,12 years,M,Caucasian,Free Lunch,LD,,IQ = 104; reading grade level= 2.0
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),3,15 years,M,Caucasian,,LD,,IQ = 89; Reading grade level = 6.3
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),4,14 years,M,Caucasian,Free Lunch,LD,,IQ = 101; Reading grade level = 3.8
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),5,15 years,F,Caucasian,,LD,,IQ = 88; Reading grade level = 6.0
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),6,12 years,M,Caucasian,Free Lunch,LD,,IQ = 101; Reading Grade level = 3.3
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),7,14 years,M,Caucasian,,LD,,IQ = 105; Reading grade level = 2.5
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),8,12 years,M,Caucasian,,LD,,IQ = 96; Reading grade level = 2.9
+7854b6b347f44769,Learning Strategies Curriculum: Assignment Completion Strategy,Hughes et al. (2002),9,13 years,M,Caucasian,,LD,,IQ = 96; Reading grade level = 3.6
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",1,9th grade,M,multi-racial,N (neither free or reduced cost lunch),SLD,no,
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",2,9th grade,M,Hispanic,Free or reduced cost lunch,SLD,Limited English Proficiency,
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",3,9th grade,F,African-American,Free or reduced cost lunch ,MR,no,
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",4,9th grade,F,American-Indian,N (neither free or reduced cost lunch),SLD,no,
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",5,9th grade,M,Caucasian,Free or reduced cost lunch,SLD,no,
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",6,9th grade,F,African-American,N (Neither free or reduced cost lunch),SLD,no,
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",7,9th grade,M,Caucasian,Free or reduced cost lunch,SLD,no,
+b977769fc4b428bb,Learning Strategies Curriculum: Inference Strategy,"Fritschmann, Deshler, & Shumaker (2007)",8,9th grade,F,African-American,Information not available,SLD,no,
+97c6377c7547db35,Learning Strategies Curriculum: Test-Taking Strategy,Hughes & Schumaker (1991),Test-taking Strategy,7th & 8th graders; 13.1-17.2 yrs (M=15.1 yrs),5 males; 1 female,3 Whites; 3 African-Americans,,Learning Disability,None,All were assigned to a resource room 1-2 periods per day
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),1,7th,Male,White,Unknown,Learning Disability,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),10,7th,Male,White,Unknown,Learning Disabilities ,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),11,9th,Male,White,Unknown,Learning Disability,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),12,9th,Male,White,Unknown,Learning Disability,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),2,8th,Female,Black,Unknown,Learning Disability,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),3,9th,Male,Black,Unknown ,Learning Disability ,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),4,7th,Female,White,Unknown ,Learning Disability,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),5,8th,Female,White,Unknown,Learning Disability ,English ,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),6,9th,Male,White,Unknown,Learning Disability,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),7,7th,Male,White,Unknown,Learning Disability ,Englsih,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),8,9th,Male,Black,Unknown,Learning Disability,English,
+22f5d33b924928c9,Learning Strategies Curriculum: The Word Identification Strategy,Lenz & Hughes (1990),9,9th,Male,White,Unknown ,Learning Disability,English,
+cfcc52469f4953bb,Strategic Math Series: Partial Products,Flores & Milton (2020),Anna,11/5,Female ,White,"unknown, 50% of students at school received free/reduced lunch",OHI,English was first language ,"IQ=94, mathematics achievement SS=87 "
+cfcc52469f4953bb,Strategic Math Series: Partial Products,Flores & Milton (2020),Hugo,12/6,male ,white,"unknown, 50% of students at school received free/reduced lunch",SLD,English was first language ,"IQ=84 (predicted achievement 90), mathematics achievement SS=70"
+cfcc52469f4953bb,Strategic Math Series: Partial Products,Flores & Milton (2020),Jack,11/5,M,White,unknown. 50% of students at school received free/reduced lunch,OHI,English was first language ,"IQ=86, Mathematics Achievement SS=77 "
+9739df4c47683896,Strategic Math Series: Standard Algorithm,Flores & Hinton (2019),tina,9/3,female,African American ,unknown,not identified ,English as first language ,"IQ=91, KeyMath SS=82"
+9739df4c47683896,Strategic Math Series: Standard Algorithm,Flores & Hinton (2019),Tom,10/3,male,white,unknown,not identified,English was first language ,"IQ=88, KeyMath SS=86"
+9739df4c47683896,Strategic Math Series: Standard Algorithm,Flores & Hinton (2019),Toni,3/9,female,white,unknown,not identified ,English was first language ,"IQ=105, KeyMath SS=88"
+dd873b2cf64f2484,Strategic Math Series: Standard Algorithm,"Flores, Hinton, & Schweck (2014)",Ed,11/5,male,white,unknown,SLD,English was first language ,"special education services 10 hours per week, IQ=103, KeyMath=SS=80"
+dd873b2cf64f2484,Strategic Math Series: Standard Algorithm,"Flores, Hinton, & Schweck (2014)",Jack,11/5,male,white,unknown,SLD,English was first language ,"special education services 10 hours per week, IQ=101, KeyMath=SS=72"
+dd873b2cf64f2484,Strategic Math Series: Standard Algorithm,"Flores, Hinton, & Schweck (2014)",Jon,10/4,male,Latino,unknown,SLD,not an ELL,"special education services 10 hours per week, IQ=105, KeyMath=SS=86"
+dd873b2cf64f2484,Strategic Math Series: Standard Algorithm,"Flores, Hinton, & Schweck (2014)",Mari,10/4,Female,African American ,unknown,SLD,English was first language ,"special education services 10 hours per week, IQ=90, KeyMath=SS=86"
+3c257865c9423259,Strategic Math Series: Standard Algorithm,"Flores, Hinton, & Strozier (2014)",Al,9/3,male,White,unknown,not identified ,English was first language ,"IQ= 97, KeyMath SS=97"
+3c257865c9423259,Strategic Math Series: Standard Algorithm,"Flores, Hinton, & Strozier (2014)",Lena,9/3,female,race,unknown,not identified ,English was first language ,IQ= 111 KeyMath SS=94
+3c257865c9423259,Strategic Math Series: Standard Algorithm,"Flores, Hinton, & Strozier (2014)",May,8/3,female,white,unknown,not identified ,English was first language ,IQ=117 KeyMath SS=97
+8bb3c682c5432bd4,Taped Problems,Krohn et al. (2012),Anita,K,F,Hispanic,,,Yes,
+8bb3c682c5432bd4,Taped Problems,Krohn et al. (2012),Carlos,K,M,Hispanic,,,Yes,
+8bb3c682c5432bd4,Taped Problems,Krohn et al. (2012),Cristina,K,F,Hispanic,,,Yes,
+8bb3c682c5432bd4,Taped Problems,Krohn et al. (2012),David,K,M,White,,,No,
+2c7cf44d96546852,Taped Problems,McCallum & Schmitt (2011),Emily,8th grade,F,NR,NR,Intellectual Disability,,
+36b2234394bb8965,Taped Problems,McCallum et al. (2004),Peter,10 years/4th grade,Male,African American,NR,NR,NR,
+6c2b384b79458894,Taped Problems,Poncy et al. (2007),Sandy,10 years,Female,NR,NR,Intellectual Disability,NR,
+362bb374345b256b,Tutoring Buddy,DuBois et al. (2016),Andy,"4 years, 9 months",Male,Hispanic,Andy’s mother obtained a Bachelor of Arts degree and was a homemaker. Andy’s father obtained a Masters of Business Administration and was employed in information technology.,None,No,"Although Andy had not previously been identified as having a disability, his mother was concerned with his literacy development and his academic readiness to begin kindergarten. His mother and father learned English as a second language and spoke both Spanish and English at home."
+362bb374345b256b,Tutoring Buddy,DuBois et al. (2016),Jane,"4 years, 2 months",Female,Caucasian,Jane’s mother obtained a Master’s of Fine Arts and was a homemaker. Jane’s father obtained a doctoral degree and was employed at a financial firm.,Jane was identified at age 2 as having a communication disability related to expressive language and social pragmatic deficits.,No,"No other details provided (DuBois, Volpe, Burns, & Hoffman, Tentatively accepted)."
+362bb374345b256b,Tutoring Buddy,DuBois et al. (2016),Mary,"4 years, 10 months",Female,Hispanic,Mary’s mother obtained a Bachelor of Arts degree in social work and was a homemaker. Mary’s father obtained a Bachelors of Arts degree in business and owned a construction company.,Receiving services for a communication disability,Yes,Mary was identified at age 3 as having a communication disability and received speech and language therapy services to address articulation deficits. These services were discontinued six months prior to treatment. Mary attended a general education preschool for 15 hours a week and had been participating in preschool for 8 months prior to entering the study.
+f927224688925c8c,Tutoring Buddy,Volpe et al. (2011),Andy,6 years-old/Kindergarten,Male,Black,Low,Unknown,No,"No other details provided (Volpe, Burns, DuBois, & Zaslofsky, 2011)."
+f927224688925c8c,Tutoring Buddy,Volpe et al. (2011),Jenny,6 years-old/Kindergarten,Female,Black,Low,Unknown,No,"No other details provided (Volpe, Burns, DuBois, & Zaslofsky, 2011)."
+f927224688925c8c,Tutoring Buddy,Volpe et al. (2011),Mary,5 years-old/Kindergarten,Female,"White, Hispanic",Low,Unknown,Yes,"No other details provided (Volpe, Burns, DuBois, & Zaslofsky, 2011)."
+f927224688925c8c,Tutoring Buddy,Volpe et al. (2011),Renee,6 years-old/Kindergarten,Female,Hispanic,Low,Unknown,No,"No other details provided (Volpe, Burns, DuBois, & Zaslofsky, 2011)."

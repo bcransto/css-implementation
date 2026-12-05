@@ -4,3 +4,6 @@ __pycache__/
 *.pyc
 .secret
 .env
+data/ncii/raw/
+data/ncii/screening/raw/
+data/ncii/pm/raw/
